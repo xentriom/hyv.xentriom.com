@@ -8,7 +8,7 @@ export function baseOptions(): BaseLayoutProps {
     nav: {
       title: (
         <>
-          <Image src="/logo.png" alt="HoYoVista" width={20} height={20} className="rounded-md" />
+          <Image src="/logo.jpg" alt="HoYoVista" width={20} height={20} className="rounded-md" />
           <span className="font-medium">HoYoVista</span>
         </>
       ),
